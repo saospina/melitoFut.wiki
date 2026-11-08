@@ -71,13 +71,13 @@ _Última revisión: AAAA-MM-DD_
 
 ## Ejemplo de diagrama Mermaid
 
-```markdown
+````markdown
 ```mermaid
 flowchart LR
   A["Organizador"] --> B["Bot"]
   B --> C["Jugadores"]
 ```
-```
+````
 
 ## Lista de verificación antes de guardar
 
